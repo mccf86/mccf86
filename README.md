@@ -1,6 +1,19 @@
 # Olá, eu sou o Matheus 👋
 
-Pós-graduando no **PPGEE** (Engenharia Elétrica) e fundador da **[MCCF Solutions](https://mccfsolutions.com)**. Trabalho na fronteira entre **automação industrial** e **tecnologias descentralizadas**: gêmeos digitais de robôs colaborativos de um lado, contratos inteligentes em diferentes blockchains do outro.
+Engenheiro eletricista, consultor técnico em robótica móvel e fundador da **[MCCF Solutions](https://mccfsolutions.com)**. Trabalho na fronteira entre **automação industrial** e **tecnologias descentralizadas**: gêmeos digitais de robôs colaborativos de um lado, contratos inteligentes em diferentes blockchains do outro.
+
+## 🎓 Mestrado e pesquisa
+
+**Aluno especial no Mestrado em Engenharia Elétrica (PPGEE/UFAM)**, desde 2026, com estudos em:
+
+- **Indústria 4.0:** sistemas de automação, Lean Manufacturing e qualidade. Projeto relacionado: [gêmeo digital do cobot UR5e](https://github.com/mccf86/gemeo-digital-ur5e).
+- **Aplicações descentralizadas em blockchain (Web3):** comparação entre arquiteturas EVM e BVM, com contratos em [Solidity](https://github.com/mccf86/counter-hardhat) e [sCrypt](https://github.com/mccf86/counterbvm).
+
+## 💼 Experiência
+
+- **Acta Robotics**, Manaus (desde 2020): consultor comercial técnico em robótica móvel (AMR), da venda técnica à manutenção eletrônica e mecânica.
+- **Formação:** Engenharia Elétrica (UNIP, 2018) · Sistemas de Gestão da Qualidade (ISO 9001:2015).
+- **Idiomas:** português, inglês e francês.
 
 ## 🔭 Projetos em destaque
 
